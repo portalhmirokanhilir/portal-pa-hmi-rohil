@@ -34,8 +34,10 @@ footer{background:#092f21;color:#dce9e0;padding:24px 20px;text-align:center;font
 <main class="wrap">
   <section class="intro"><h2>Layanan Bidang Pembinaan Anggota</h2><p>Pilih jenis layanan yang dibutuhkan. Pengajuan Permohonan Training kini sudah dapat dilakukan secara daring.</p></section>
   <section class="grid">
-    <article class="card"><div class="num">01 / TRAINING</div><h3>Permohonan Training</h3><p>Ajukan rencana pelaksanaan training HMI dan unggah dokumen persyaratan melalui formulir resmi.</p><a class="action" href="https://forms.gle/S3qjCEDkgGwikufc6" target="_blank" rel="noopener">Isi Formulir Training ↗</a></article>
-    <article class="card"><div class="num">02 / MANDAT</div><h3>Permohonan Surat Mandat</h3><p>Pengajuan surat mandat untuk utusan atau delegasi kegiatan organisasi.</p><span class="status">Segera diaktifkan</span></article>
+```html
+<article class="card"><div class="num">01 / TRAINING</div><h3>Permohonan Training</h3><p>Ajukan rencana pelaksanaan training HMI dan unggah dokumen persyaratan melalui formulir resmi.</p><a class="action" href="https://forms.gle/S3qjCEDkgGwikufc6" target="_blank" rel="noopener">Isi Formulir Training ↗</a>
+</article>```    
+<article class="card"><div class="num">02 / MANDAT</div><h3>Permohonan Surat Mandat</h3><p>Pengajuan surat mandat untuk utusan atau delegasi kegiatan organisasi.</p><span class="status">Segera diaktifkan</span></article>
     <article class="card"><div class="num">03 / SERTIFIKAT</div><h3>Pengajuan E-Sertifikat LK I</h3><p>Pengajuan penerbitan sertifikat setelah data dan kelulusan peserta diverifikasi.</p><span class="status">Segera diaktifkan</span></article>
     <article class="card"><div class="num">04 / PELAPORAN</div><h3>Laporan Pelaksanaan Training</h3><p>Pelaporan hasil kegiatan training, data peserta, instruktur, evaluasi, dan dokumen pendukung.</p><span class="status">Segera diaktifkan</span></article>
     <article class="card"><div class="num">05 / DATABASE</div><h3>Pendataan Instruktur &amp; Pemateri</h3><p>Pendataan kompetensi, pengalaman perkaderan, bidang keahlian, dan ketersediaan instruktur.</p><span class="status">Segera diaktifkan</span></article>
